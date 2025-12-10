@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+python-dotenv
+grpcio
+openai
+boto3#to manage aws services  
+numpy
+plotly
